@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Cooking pot body -->
+  <rect x="12" y="28" width="40" height="24" rx="4" ry="4" fill="#f97316" />
+  <!-- Pot rim -->
+  <rect x="8" y="24" width="48" height="6" rx="3" ry="3" fill="#f97316" />
+  <!-- Left handle -->
+  <rect x="2" y="25" width="8" height="4" rx="2" ry="2" fill="#ea580c" />
+  <!-- Right handle -->
+  <rect x="54" y="25" width="8" height="4" rx="2" ry="2" fill="#ea580c" />
+  <!-- Lid knob -->
+  <circle cx="32" cy="18" r="4" fill="#ea580c" />
+  <!-- Lid -->
+  <ellipse cx="32" cy="22" rx="16" ry="3" fill="#fb923c" />
+  <!-- Steam lines -->
+  <path d="M24 12 Q26 6 24 2" stroke="#f97316" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.6" />
+  <path d="M32 10 Q34 4 32 0" stroke="#f97316" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.6" />
+  <path d="M40 12 Q42 6 40 2" stroke="#f97316" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.6" />
+</svg>
